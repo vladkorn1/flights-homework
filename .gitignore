@@ -1,0 +1,4 @@
+.env
+.venv/
+.spark-ivy/
+.ipynb_checkpoints/airports.csv
